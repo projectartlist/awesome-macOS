@@ -192,6 +192,7 @@
 - [OmniGraffle](https://www.omnigroup.com/omnigraffle) - An app for creating precise, beautiful graphics.
 - [Pixea](https://www.imagetasks.com/pixea/) - An image viewer for macOS with a nice minimal modern user interface. ![Freeware][Freeware Icon]
 - [Pixelmator](http://www.pixelmator.com/mac/) - Powerful image editor, possible Photoshop alternative.
+- [ShotLite](https://github.com/projectartlist/ShotLite) - Native Swift menu bar screen capture, 60 FPS MP4/GIF clip recorder, scrolling capture, offline OCR, secret redaction, and Before/After visual diff tool. [![Open-Source Software][OSS Icon]](https://github.com/projectartlist/ShotLite) ![Freeware][Freeware Icon]
 - [Sketch](http://www.sketchapp.com/) - Hybrid vector/bitmap layout application, especially useful for UI, web and mobile design.
 - [Sketch Toolbox](http://sketchtoolbox.com/) - A super simple plugin manager for Sketch. [![Open-Source Software][OSS Icon]](https://github.com/buzzfeed/Sketch-Toolbox)
 - [xScope](http://xscopeapp.com/) - Tools for measuring, inspecting and testing on-screen graphics and layouts.
